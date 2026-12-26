@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Magpie 媒体工具",
+    "description": "把本机 Magpie 网关封装成原生工具:生成图像、视频、语音、音乐,解读图片或视频,以及联网搜索与抓取。插件负责把产物下载回来并写进会话的工作目录,任务拿到的是本地路径,而不是一小时后失效的链接。同时把 Magpie 注册为 web 能力的 provider,原生 web_search 和 web_fetch 也走同一个网关。",
+    "detail": "docs/DETAIL.md"
+  }
+}
