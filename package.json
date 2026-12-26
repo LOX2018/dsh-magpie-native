@@ -1,0 +1,44 @@
+{
+  "name": "dsh-magpie-native",
+  "version": "1.0.0",
+  "description": "Bring the local Magpie gateway into DeepSeek Harness as native tools: generate images, video, speech and music, describe media, transcribe audio, and search the web, with every produced file written into the session's working directory.",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "magpie",
+    "video",
+    "image",
+    "audio",
+    "web-search"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "engines": {
+    "node": ">=22.13",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.2.1",
+    "@deepseek-ai/dsh-tools": "0.3.0-rc.4"
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "~3.20.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
