@@ -1,0 +1,26 @@
+# The Magpie gateway behind native media tools, so a task generates images,
+# video, speech or music and gets files in its own working directory. The same
+# plugin registers Magpie as the web capability's provider, so the harness'
+# own web_search and web_fetch reach the gateway too.
+- insert:
+    - id: magpie-native
+      name: 'dsh-magpie-native'
+      config:
+        baseUrl: http://127.0.0.1:3425
+        videoModels:
+          - workbuddy/kling-video-v3
+          - workbuddy/minimax-video-h3
+          - minimax-code/MiniMax-H3
+        imageModels:
+          - agnes-cn/agnes-image-2.5-flash
+          - openrouter/google/gemini-3.1-flash-image
+          - electronhub/sdxl
+        timeoutMs: 600000
+        pollIntervalMs: 5000
+        seconds: 5
+        outputDir: magpie
+        # Where the gateway can fetch a workspace file from. Set this to a web
+        # server that serves the workspace root, for example
+        # http://your-host/files. Leave it empty when every file the gateway
+        # reads is already reachable by a link.
+        publicBaseUrl: ''
