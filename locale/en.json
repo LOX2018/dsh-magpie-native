@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Magpie media tools",
+    "description": "Wraps the local Magpie gateway as native tools for generating images, video, speech and music, for describing an image or video, and for searching and fetching the web. Every produced file is downloaded by the plugin and written into the session's working directory, so a task receives a local path instead of a link that expires in an hour. The same plugin registers Magpie as the web capability's provider, so the harness' own web_search and web_fetch reach the same gateway.",
+    "detail": "docs/DETAIL.md"
+  }
+}
